@@ -1,0 +1,20 @@
+# Normalize text files and check them out with LF line endings.
+* text=auto eol=lf
+
+# Explicitly enforce LF for project source, scripts, configuration, and docs.
+*.py    text eol=lf
+*.sh    text eol=lf
+*.yaml  text eol=lf
+*.yml   text eol=lf
+*.toml  text eol=lf
+*.md    text eol=lf
+
+# Keep common generated/binary assets byte-for-byte unchanged.
+*.gif   binary
+*.jpeg  binary
+*.jpg   binary
+*.pdf   binary
+*.png   binary
+*.whl   binary
+*.zip   binary
+*.gz    binary

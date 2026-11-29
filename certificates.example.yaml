@@ -1,0 +1,20 @@
+# Copy this file to ./certificates.yaml and customize it as needed.
+# Missing `enabled` values on certificates and vhosts default to true.
+# To disable a domain, comment out its YAML list item with `#`.
+certificates:
+  - name: example-site
+    enabled: true
+    vhosts:
+      - enabled: true
+        docroot: /var/www/site
+        domains:
+          - example.com
+          - www.example.com
+          # - old.example.com       # Disabled (commented out)
+
+      - enabled: true
+        docroot: /var/www/static
+        domains:
+          - static.example.com
+          - cdn.example.com
+          # - old-static.example.com  # Disabled (commented out)
